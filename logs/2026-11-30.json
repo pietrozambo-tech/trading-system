@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
-  "spy_pct": 0.004143456905304149,
-  "spy_source": "open_935",
+  "spy_pct": 0.006316,
+  "spy_source": "official_close",
   "blocked": null,
   "pipeline": [
     {
