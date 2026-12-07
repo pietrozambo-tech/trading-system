@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-07",
+  "spy_pct": -0.0053696989672599,
+  "spy_source": "open_935",
+  "blocked": null,
+  "pipeline": [
+    {
+      "stage": "universe",
+      "count": 72,
+      "tickers": [
+        "AAPL",
+        "MSFT",
+        "NVDA",
+        "AMZN",
+        "META",
+        "GOOGL",
+        "TSLA",
+        "AMD",
+        "NFLX",
+        "CRM",
+        "ORCL",
+        "ADBE",
+        "QCOM",
+        "MU",
+        "AVGO",
+        "AMAT",
+        "MRVL",
+        "PLTR",
+        "SMCI",
+        "ARM",
+        "VRT",
+        "APP",
+        "CRWV",
+        "CBRS",
+        "DELL",
+        "ANET",
+        "LITE",
+        "CRDO",
+        "COHR",
+        "CIEN",
+        "JPM",
+        "GS",
+        "SOFI",
+        "AFRM",
+        "DKNG",
+        "SHOP",
+        "CVNA",
+        "CELH",
+        "CAVA",
+        "UNH",
+        "ABBV",
+        "MRNA",
+        "TEM",
+        "HIMS",
+        "OXY",
+        "ENPH",
+        "MSTR",
+        "COIN",
+        "HOOD",
+        "MARA",
+        "RIOT",
+        "CIFR",
+        "DAL",
+        "NCLH",
+        "CCL",
+        "RIVN",
+        "NIO",
+        "ASTS",
+        "RDW",
+        "LUNR",
+        "CCJ",
+        "NNE",
+        "SMR",
+        "OKLO",
+        "CEG",
+        "VST",
+        "LEU",
+        "GEV",
+        "IONQ",
+        "QBTS",
+        "QUBT",
+        "RGTI"
+      ]
+    },
+    {
+      "stage": "premarket_scan",
+      "count": 6,
+      "tickers": [
+        "SHOP",
+        "CVNA",
+        "ABBV",
+        "META",
+        "MRNA",
+        "ADBE"
+      ],
+      "note": "gap>+0.5%"
+    },
+    {
+      "stage": "binary_filters_L1",
+      "count": 5,
+      "tickers": [
+        "SHOP",
+        "CVNA",
+        "ABBV",
+        "META",
+        "MRNA"
+      ]
+    },
+    {
+      "stage": "L2_signals_passed",
+      "count": 2,
+      "tickers": [
+        "SHOP",
+        "CVNA"
+      ],
+      "note": "confidence>=0.65 & vol_ratio>=1.5x"
+    }
+  ],
+  "premarket_candidates": [
+    {
+      "ticker": "SHOP",
+      "gap_pct": 4.72,
+      "adv_m": 8.9,
+      "short_float_pct": 1.5,
+      "dist_from_3m_high_pct": -18.4,
+      "prev_day_return_pct": 0.53
+    },
+    {
+      "ticker": "CVNA",
+      "gap_pct": 2.69,
+      "adv_m": 8.9,
+      "short_float_pct": 13.7,
+      "dist_from_3m_high_pct": -7.0,
+      "prev_day_return_pct": 3.01
+    },
+    {
+      "ticker": "ABBV",
+      "gap_pct": 2.14,
+      "adv_m": 5.2,
+      "short_float_pct": 1.1,
+      "dist_from_3m_high_pct": -3.7,
+      "prev_day_return_pct": 1.38
+    },
+    {
+      "ticker": "META",
+      "gap_pct": 2.12,
+      "adv_m": 20.8,
+      "short_float_pct": 2.7,
+      "dist_from_3m_high_pct": -17.8,
+      "prev_day_return_pct": -0.29
+    },
+    {
+      "ticker": "MRNA",
+      "gap_pct": 1.83,
+      "adv_m": 14.5,
+      "short_float_pct": 9.9,
+      "dist_from_3m_high_pct": -10.8,
+      "prev_day_return_pct": 3.0
+    },
+    {
+      "ticker": "ADBE",
+      "gap_pct": 1.08,
+      "adv_m": 4.5,
+      "short_float_pct": 5.2,
+      "dist_from_3m_high_pct": -24.8,
+      "prev_day_return_pct": 0.36
+    }
+  ],
+  "l1_rejects": [
+    {
+      "ticker": "ADBE",
+      "reason": "adv_4,546,785<min_5,000,000"
+    }
+  ],
+  "signals": [
+    {
+      "ticker": "SHOP",
+      "confidence": 0.7667,
+      "passes_threshold": true,
+      "participation": true,
+      "reject_reason": null,
+      "post_open_advance": true,
+      "or_position": 0.5305,
+      "gap_retention": 0.9876,
+      "vol_boost": 0.1,
+      "vol_ratio": 4.139,
+      "vol_today": 45983,
+      "vol_avg": 11108,
+      "or_bar_count": 5,
+      "or_last_bar": "09:34",
+      "catalyst_bonus": 0.0,
+      "short_float": 0.0146,
+      "short_squeeze_bonus": 0.0,
+      "gap_pct": 0.04718989497587288,
+      "price_935": 151.0,
+      "open_930": 149.01,
+      "prev_close": 140.92
+    },
+    {
+      "ticker": "CVNA",
+      "confidence": 0.7667,
+      "passes_threshold": true,
+      "participation": true,
+      "reject_reason": null,
+      "post_open_advance": true,
+      "or_position": 0.6202,
+      "gap_retention": 0.9464,
+      "vol_boost": 0.1,
+      "vol_ratio": 22.194,
+      "vol_today": 249853,
+      "vol_avg": 11257,
+      "or_bar_count": 5,
+      "or_last_bar": "09:34",
+      "catalyst_bonus": 0.0,
+      "short_float": 0.1368,
+      "short_squeeze_bonus": 0.0,
+      "gap_pct": 0.026886261261261212,
+      "price_935": 73.89,
+      "open_930": 73.37,
+      "prev_close": 71.04
+    },
+    {
+      "ticker": "ABBV",
+      "confidence": 1.2,
+      "passes_threshold": false,
+      "participation": false,
+      "reject_reason": "no_participation: vol 0.61x < 1.5x",
+      "post_open_advance": true,
+      "or_position": 0.949,
+      "gap_retention": 1.0,
+      "vol_boost": 0.0,
+      "vol_ratio": 0.607,
+      "vol_today": 4792,
+      "vol_avg": 7896,
+      "or_bar_count": 5,
+      "or_last_bar": "09:34",
+      "catalyst_bonus": 0.2,
+      "short_float": 0.0105,
+      "short_squeeze_bonus": 0.0,
+      "gap_pct": 0.021428571428571443,
+      "price_935": 291.82,
+      "open_930": 290.33,
+      "prev_close": 285.6
+    },
+    {
+      "ticker": "META",
+      "confidence": 1.0,
+      "passes_threshold": false,
+      "participation": false,
+      "reject_reason": "no_participation: vol 1.27x < 1.5x",
+      "post_open_advance": true,
+      "or_position": 0.9712,
+      "gap_retention": 0.9784,
+      "vol_boost": 0.0,
+      "vol_ratio": 1.268,
+      "vol_today": 33222,
+      "vol_avg": 26209,
+      "or_bar_count": 5,
+      "or_last_bar": "09:34",
+      "catalyst_bonus": 0.0,
+      "short_float": 0.0271,
+      "short_squeeze_bonus": 0.0,
+      "gap_pct": 0.021178945355452446,
+      "price_935": 653.24,
+      "open_930": 637.94,
+      "prev_close": 627.51
+    },
+    {
+      "ticker": "MRNA",
+      "confidence": 0.6667,
+      "passes_threshold": false,
+      "participation": false,
+      "reject_reason": "no_participation: vol 0.54x < 1.5x",
+      "post_open_advance": true,
+      "or_position": 0.6859,
+      "gap_retention": 0.0806,
+      "vol_boost": 0.0,
+      "vol_ratio": 0.543,
+      "vol_today": 6968,
+      "vol_avg": 12837,
+      "or_bar_count": 5,
+      "or_last_bar": "09:34",
+      "catalyst_bonus": 0.0,
+      "short_float": 0.098900005,
+      "short_squeeze_bonus": 0.0,
+      "gap_pct": 0.018295657830541552,
+      "price_935": 250.96,
+      "open_930": 249.06,
+      "prev_close": 245.96
+    }
+  ],
+  "llm_input": [
+    "SHOP",
+    "CVNA"
+  ],
+  "llm_output": {
+    "trade_1": {
+      "ticker": "CVNA",
+      "direction": "long",
+      "confidence": 0.7667,
+      "reason": "Setup tecnico solido con gap retention al 94.6% e momentum positivo nei primi 5 minuti; nessun catalyst identificabile ma i segnali tecnici (2/3) sono sufficienti a superare la soglia, con titolo solo al -7% dai massimi di 3 mesi che riduce la resistenza sopra.",
+      "price_935": 73.89
+    },
+    "trade_2": null,
+    "no_trade_reason": "SHOP escluso per presenza di news negative rilevanti: il direttore Tobias Lutke ha depositato un Form 144 per la vendita di 234.000 azioni, segnale insider bearish che penalizza un setup gi\u00e0 privo di catalyst positivi e con il titolo al -18.4% dai massimi di 3 mesi; a parit\u00e0 di confidence_algo si preferisce CVNA che non ha news sfavorevoli."
+  },
+  "llm_excluded_top": null,
+  "trades": [
+    {
+      "ticker": "CVNA",
+      "qty": 718,
+      "entry_price": 74.107047,
+      "entry_time": "09:38:06",
+      "entry_ts": 1796654286.2750585,
+      "direction": "long",
+      "confidence": 0.7667,
+      "reason": "Setup tecnico solido con gap retention al 94.6% e momentum positivo nei primi 5 minuti; nessun catalyst identificabile ma i segnali tecnici (2/3) sono sufficienti a superare la soglia, con titolo solo al -7% dai massimi di 3 mesi che riduce la resistenza sopra.",
+      "order_id": "f48f5295-4b3e-4bdc-9870-23e1032a8f98",
+      "stop_atr": 70.4169,
+      "stop_pct": 72.6249,
+      "stop_price": 72.6249,
+      "atr14": 3.6902,
+      "peak_price": 74.88,
+      "breakeven_armed": false,
+      "stop_label": null,
+      "exit_price": 73.83,
+      "exit_time": "15:45:21",
+      "exit_reason": "eod_close",
+      "pnl_usd": -198.92,
+      "pnl_pct": -0.0037,
+      "catalyst_bonus": 0.0,
+      "vol_boost": 0.1,
+      "vol_ratio": 22.194,
+      "short_float": 0.1368,
+      "short_squeeze_bonus": 0.0,
+      "post_open_advance": true,
+      "or_position": 0.6202,
+      "gap_retention": 0.9464,
+      "gap_pct": 0.026886261261261212,
+      "news": [
+        {
+          "author": "",
+          "content": "",
+          "created_at": "2026-12-07T14:31:37Z",
+          "headline": "Carvana Named a Winner of the 2027 CSO Awards",
+          "id": 138290427,
+          "images": [],
+          "source": "fiscal.ai",
+          "summary": "Carvana has been recognized as a winner of the 2027 CSO Awards, which honor organizations for excellence in security and risk management.",
+          "symbols": [
+            "CVNA"
+          ],
+          "updated_at": "2026-12-07T14:31:37Z",
+          "url": "https://www.newswire.com/newsroom/en/publishing-and-media/2027-cso-award-winners-and-hall-of-fame-inductees-to-be-recognized-at-the-cso-cybers-1548867"
+        }
+      ],
+      "recent_prices": [
+        [
+          73.94,
+          "15:44:09"
+        ],
+        [
+          73.9,
+          "15:44:22"
+        ],
+        [
+          73.9,
+          "15:44:22"
+        ],
+        [
+          73.9,
+          "15:44:54"
+        ],
+        [
+          73.82,
+          "15:45:10"
+        ]
+      ]
+    }
+  ]
+}
